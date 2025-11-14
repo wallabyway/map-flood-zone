@@ -1,0 +1,30 @@
+{
+  "name": "palm-springs-flood-zone-map",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Interactive flood zone map for Palm Springs and Cathedral City area",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite preview --port 8080"
+  },
+  "dependencies": {
+    "alpinejs": "^3.13.3",
+    "maplibre-gl": "^3.6.2"
+  },
+  "devDependencies": {
+    "vite": "^5.0.8"
+  },
+  "keywords": [
+    "maplibre",
+    "flood-zones",
+    "palm-springs",
+    "gis",
+    "mapping",
+    "alpine.js"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

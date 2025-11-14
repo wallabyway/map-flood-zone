@@ -1,0 +1,20 @@
+# Project-Specific Cursor Rules for map-flood-zone
+
+## Development Server
+- **NEVER** attempt to start, stop, or restart the development server (vite, npm run dev, etc.)
+- The user is always running vite in a separate terminal session
+- Do not run commands like `npm run dev`, `vite`, `lsof`, `pkill`, or any server management commands
+- After making changes to files, simply inform the user that changes are complete and ready to test
+
+## Project Context
+- This is a MapLibre GL JS application for visualizing FEMA flood zones in Palm Springs/Cathedral City area
+- Uses Vite as the build tool
+- Main files: index.html, main.mjs, mapUtils.mjs, styles.css
+- Tech stack: MapLibre GL JS, Alpine.js, Tailwind CSS
+
+## Code Style
+- Follow existing patterns in the codebase
+- Keep functions focused and modular
+- Use ES6+ modern JavaScript syntax
+- Prefer declarative code over imperative
+

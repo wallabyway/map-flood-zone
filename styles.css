@@ -1,0 +1,55 @@
+/* Custom styles for Palm Springs Flood Zone Map */
+
+#map {
+    cursor: grab;
+}
+
+#map:active {
+    cursor: grabbing;
+}
+
+/* MapLibre popup customization */
+.maplibregl-popup-content {
+    border-radius: 1.5rem;
+    padding: 0;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+.maplibregl-popup-tip {
+    border-top-color: rgba(255, 255, 255, 0.95);
+}
+
+/* Location markers styling */
+.location-marker:hover {
+    transform: rotate(-45deg) scale(1.2);
+    filter: brightness(1.1);
+}
+
+/* Geocoder search box styling */
+.maplibregl-ctrl-geocoder {
+    min-width: 320px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border-radius: 1.5rem;
+    margin: 1rem;
+}
+
+.maplibregl-ctrl-geocoder input {
+    border-radius: 1.5rem;
+    font-size: 0.875rem;
+    padding: 0.75rem 1rem;
+}
+
+.maplibregl-ctrl-geocoder .suggestions {
+    border-radius: 1rem;
+    margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .legend {
+        max-width: 90%;
+        right: 50%;
+        transform: translateX(50%);
+    }
+}
